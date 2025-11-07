@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+env/
+
+# Django
+*.sqlite3
+/staticfiles/
+
+# Tailwind
+node_modules/
+config/static/src/output.css
+package-lock.json
+
+# Environment variables
+.env

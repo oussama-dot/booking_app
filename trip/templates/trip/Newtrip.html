@@ -1,0 +1,6 @@
+<form method="post" enctype="multipart/form-data">
+  {% csrf_token %}
+  <div class="bg-red-400">{{ form.country }}</div>
+  <div class="bg-red-200">{{ form.city }}</div>
+  <button type="submit">post</button>
+</form>

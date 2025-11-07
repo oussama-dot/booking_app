@@ -1,0 +1,9 @@
+{% extends 'trip/_base.html' %}
+{% load crispy_forms_tags %}
+{% block content %}
+  <form method="post">
+    {% csrf_token %}
+    {{ form|crispy }}
+    <button class="mt-9 flex justify-center w-[70px] h-[30px] bg-violet-600 text-white text-center rounded-full cursor-pointer" type="submit">Login</button>
+  </form>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends 'trip/_base.html' %}
+
+{% block content %}
+  <style>
+    body {
+      background-image: none;
+    }
+  </style>
+  <div class="drop-shadow-black w-[90vw] h-[90vh] mt-6 bg-white rounded-[10px] drop-shadow-md flex relative ">
+    <div class="ml-2 mt-2 relative flex h-[100px] w-[400px] rounded-lg bg-orange-200">
+      <img class="m-1 h-[90px] w-[100px] bg-emerald-500" src="{image}" alt="" />
+      <p>title :</p>
+      <div class="absolute right-0 mt-1 mr-4 flex flex-col gap-5">
+        <a class="hover:bg-red-400 text-center rounded-md h-[35px] w-[50px] self-start bg-amber-300 text-white" href="#">edit</a>
+        <a class="pt-1 hover:bg-red-400 rounded-md text-center h-[35px] w-[50px] self-end bg-amber-300 text-white" href="#">delete</a>
+      </div>
+    </div>
+    <a href="{% url 'new_trip' %}">Create</a>
+    <a class="bg-orange-500 w-[90px] h-[35px] text-white text-center rounded-lg ml-[1144px] mb-4 pointer-cursor absolute bottom-0 left-0 pt-1" href="{% url 'welcome' %}">logout</a>
+  </div>
+{% endblock %}

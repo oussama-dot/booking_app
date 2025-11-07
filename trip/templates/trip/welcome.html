@@ -1,0 +1,24 @@
+{% extends 'trip/_base.html' %}
+
+{% block content %}
+  <style>
+    body {
+      background-image: url('./static/trip/bg.jpg');
+    }
+  </style>
+  <div class="flex justify-end gap-4 m-3">
+    <button class="pointer bg-blue-600 hover:bg-blue-800 text-white font-bold py-2 px-4 rounded"><a href="{% url 'register' %}">register</a></button>
+    <button class="pointer bg-blue-600 hover:bg-blue-800 text-white font-bold py-2 px-4 rounded"><a href="{% url 'login' %}">login</a></button>
+  </div>
+  <p class="bg-gradient-to-r from-blue-500 via-blue-600-400 to-white inline-block text-transparent bg-clip-text font-extrabold text-[72px] ml-5 mb-[-30px]">
+    Welcome To <br /> Nova Trip
+  </p>
+
+  <div>
+    <div class="flex gap-4 items-center ml-[30px] h-screen mt-0">
+      <img class="rounded-lg w-[200] h-[400px]" src="\media\images\image-trip-one.jpg" alt="" />
+      <img class="rounded-lg w-[200px] h-[400px]" src="\media\images\image-trip-two.jpg" alt="" />
+      <img class="rounded-lg w-[150px] h-[300px]" src="\media\images\image-trip-three.jpg" alt="" />
+    </div>
+  </div>
+{% endblock %}
